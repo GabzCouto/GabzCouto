@@ -20,7 +20,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 <p align="center">✦ ───────── ✦ ───────── ✦</p>
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -30,7 +30,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 </div>
 
-## 🧰 Ferramentas
+##  Ferramentas
 
 <div align="center">
 
@@ -44,7 +44,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 </div>
 
-## 🌌 O que eu construo
+##  O que eu construo
 
 <table width="100%">
 <tr>
@@ -54,41 +54,41 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 </tr>
 </table>
 
-## 🪐 Projetos
+##  Projetos
 
 <!-- Cards de exemplo: troque nome, descrição e link pelos seus projetos reais -->
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3>📱 App Android</h3>
+<h3> App Android</h3>
 <p>Aplicativo de tarefas com cadastro e lembretes.</p>
 <p><code>Java</code> <code>Android Studio</code></p>
-<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
+<p> Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>🖥️ Sistema Desktop</h3>
+<h3> Sistema Desktop</h3>
 <p>Controle de estoque com cadastro e relatórios.</p>
 <p><code>C#</code> <code>SQL Server</code></p>
-<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
+<p> Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🌐 Site Responsivo</h3>
+<h3> Site Responsivo</h3>
 <p>Página com formulário e layout adaptável.</p>
 <p><code>HTML</code> <code>CSS</code> <code>Bootstrap</code></p>
-<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
+<p> Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 </tr>
 </table>
 
-## 🎯 Objetivos Atuais
+##  Objetivos Atuais
 
 <div align="center">
 <img src="./assets/objetivos.svg" width="100%" alt="Terminal com meus objetivos: Back-end com Java e C#, bancos de dados e SQL, apps Android, Arduino e documentação"/>
 </div>
 
-## 📊 My GitHub Stats ✦
+##  My GitHub Stats ✦
 
 <div align="center">
 
@@ -101,7 +101,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 </div>
 
-## 📡 Contato
+##  Contato
 
 <div align="center">
 
