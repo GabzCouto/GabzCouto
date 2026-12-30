@@ -63,13 +63,13 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 <h3>📱 App Android</h3>
 <p>Aplicativo de tarefas com cadastro e lembretes.</p>
 <p><code>Java</code> <code>Android Studio</code></p>
-<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🖥️ Sistema Desktop</h3>
 <p>Controle de estoque com cadastro e relatórios.</p>
 <p><code>C#</code> <code>SQL Server</code></p>
-<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 </tr>
 <tr>
@@ -77,13 +77,13 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 <h3>🌐 Site Responsivo</h3>
 <p>Página com formulário e layout adaptável.</p>
 <p><code>HTML</code> <code>CSS</code> <code>Bootstrap</code></p>
-<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🤖 Estação Arduino</h3>
 <p>Leitura de sensores com alertas.</p>
 <p><code>Arduino</code> <code>C++</code></p>
-<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
 </tr>
 </table>
@@ -98,35 +98,33 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 <div align="center">
 
-<img width="54%" src="https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb&icon_color=7fd4ff" alt="Estatísticas do GitHub"/>
-<img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb" alt="Linguagens mais usadas"/>
+<img width="54%" src="https://github-stats-extended.vercel.app/api?username=GabzCouto&show_icons=true&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb&icon_color=7fd4ff" alt="Estatísticas do GitHub"/>
+<img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabzCouto&layout=compact&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb" alt="Linguagens mais usadas"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=0a1128&ring=e8c66a&fire=e8c66a&currStreakLabel=7fd4ff&sideLabels=cfe0fb&currStreakNum=ffffff&sideNums=ffffff&dates=8fb4e3" alt="Sequência de contribuições"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=GabzCouto&hide_border=true&background=0a1128&ring=e8c66a&fire=e8c66a&currStreakLabel=7fd4ff&sideLabels=cfe0fb&currStreakNum=ffffff&sideNums=ffffff&dates=8fb4e3" alt="Sequência de contribuições"/>
 
-<img width="100%" src="https://github-activity-graph.luckylinux.dev/graph?username=SEU_USUARIO&bg_color=0a1128&color=cfe0fb&line=7fd4ff&point=e8c66a&area=true&hide_border=true" alt="Gráfico de atividade"/>
+<img width="100%" src="https://github-activity-graph.luckylinux.dev/graph?username=GabzCouto&bg_color=0a1128&color=cfe0fb&line=7fd4ff&point=e8c66a&area=true&hide_border=true" alt="Gráfico de atividade"/>
 
 </div>
 
 ## 🏆 Troféus
 
 <div align="center">
-<img width="100%" src="https://github-trophies.vercel.app/?username=SEU_USUARIO&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8" alt="Troféus do GitHub"/>
+<img width="100%" src="https://github-trophies.vercel.app/?username=GabzCouto&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8" alt="Troféus do GitHub"/>
 </div>
 
 ## 🐍 Snake de Contribuições
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake.svg" alt="Cobra percorrendo o gráfico de contribuições"/>
+<img width="100%" src="https://raw.githubusercontent.com/GabzCouto/GabzCouto/output/snake.svg" alt="Cobra percorrendo o gráfico de contribuições"/>
 </div>
 
 ## 📡 Contato
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="https://instagram.com/SEU_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://github.com/GabzCouto"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:gabriel.m.couto@hotmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 
 <br/><br/>
 
