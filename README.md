@@ -113,12 +113,6 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 <img width="100%" src="https://github-trophies.vercel.app/?username=GabzCouto&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8" alt="Troféus do GitHub"/>
 </div>
 
-## 🐍 Snake de Contribuições
-
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/GabzCouto/GabzCouto/output/snake.svg" alt="Cobra percorrendo o gráfico de contribuições"/>
-</div>
-
 ## 📡 Contato
 
 <div align="center">
