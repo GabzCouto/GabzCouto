@@ -99,7 +99,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 <div align="center">
 
 <img width="54%" src="https://github-stats-extended.vercel.app/api?username=GabzCouto&show_icons=true&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb&icon_color=7fd4ff" alt="Estatísticas do GitHub"/>
-<img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabzCouto&layout=compact&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb" alt="Linguagens mais usadas"/>
+<img width="43%" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=GabzCouto&hide_border=true&background=0a1128&ring=e8c66a&fire=e8c66a&currStreakLabel=7fd4ff&sideLabels=cfe0fb&currStreakNum=ffffff&sideNums=ffffff&dates=8fb4e3" alt="Sequência de contribuições"/>
 
