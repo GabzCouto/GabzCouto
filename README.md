@@ -48,9 +48,9 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 <table width="100%">
 <tr>
-<td width="33%" align="center"><h3>🗄️ Back-end</h3>Java &amp; C#<br/><sub>Regras de negócio, desktop e console</sub></td>
-<td width="33%" align="center"><h3>💾 Database</h3>MySQL &amp; SQL Server<br/><sub>Modelagem e consultas</sub></td>
-<td width="33%" align="center"><h3>🖥️ Front-end</h3>HTML, CSS &amp; JS<br/><sub>Páginas com Bootstrap e jQuery</sub></td>
+<td width="33%" align="center"><h3> Back-end</h3>Java &amp; C#<br/><sub>Regras de negócio, desktop e console</sub></td>
+<td width="33%" align="center"><h3> Database</h3>MySQL &amp; SQL Server<br/><sub>Modelagem e consultas</sub></td>
+<td width="33%" align="center"><h3> Front-end</h3>HTML, CSS &amp; JS<br/><sub>Páginas com Bootstrap e jQuery</sub></td>
 </tr>
 </table>
 
@@ -97,7 +97,7 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 <img width="75%" src="https://streak-stats.demolab.com?user=GabzCouto&hide_border=true&background=0a1128&ring=e8c66a&fire=e8c66a&currStreakLabel=7fd4ff&sideLabels=cfe0fb&currStreakNum=ffffff&sideNums=ffffff&dates=8fb4e3" alt="Sequência de contribuições"/>
 
-<img width="100%" src="https://github-activity-graph.luckylinux.dev/graph?username=GabzCouto&bg_color=0a1128&color=cfe0fb&line=7fd4ff&point=e8c66a&area=true&hide_border=true" alt="Gráfico de atividade"/>
+<img width="100%" src="https://readme-activity-graph.vercel.app/graph?username=GabzCouto&bg_color=0a1128&color=cfe0fb&line=7fd4ff&point=e8c66a&area=true&hide_border=true" alt="Gráfico de atividade"/>
 
 </div>
 
