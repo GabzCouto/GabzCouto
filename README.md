@@ -79,12 +79,6 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 <p><code>HTML</code> <code>CSS</code> <code>Bootstrap</code></p>
 <p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>🤖 Estação Arduino</h3>
-<p>Leitura de sensores com alertas.</p>
-<p><code>Arduino</code> <code>C++</code></p>
-<p>💡 Ideia · <a href="https://github.com/GabzCouto?tab=repositories">ver repositórios</a></p>
-</td>
 </tr>
 </table>
 
