@@ -1,150 +1,135 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Gabriel Moura: A Developer in a Galaxy Far, Far Away. Back-end, Database, Front-end">
+<div align="center">
+
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Gabriel! Desenvolvedor Back-end, Database e Front-end"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=8FB4E3&center=true&vCenter=true&width=600&lines=Java+%26+C%23+no+back-end;MySQL+e+SQL+Server+nos+dados;HTML%2C+CSS+e+JS+na+interface;Android+e+Arduino+na+pr%C3%A1tica" alt="Java e C#, MySQL e SQL Server, HTML, CSS e JS, Android e Arduino"/>
+
+<p>
+  <img src="https://img.shields.io/badge/Developer-1d4ed8?style=for-the-badge" alt="Developer"/>
+  <img src="https://img.shields.io/badge/Brazil-24406e?style=for-the-badge" alt="Brazil"/>
+  <img src="https://img.shields.io/badge/Learning_%26_Building-8a6d1d?style=for-the-badge" alt="Learning and Building"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1200&amp;color=82B6DF&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=45&amp;lines=Back-end%20Developer%20in%20Progress;Database%20%26%20System%20Development;Front-end%20Development;Java%20%26%20C%23%20Developer;Building%20Systems%2C%20One%20Line%20at%20a%20Time;Exploring%20the%20Galaxy%20of%20Technology">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1200&amp;color=365A7D&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=45&amp;lines=Back-end%20Developer%20in%20Progress;Database%20%26%20System%20Development;Front-end%20Development;Java%20%26%20C%23%20Developer;Building%20Systems%2C%20One%20Line%20at%20a%20Time;Exploring%20the%20Galaxy%20of%20Technology" alt="Back-end Developer in Progress · Java &amp; C# Developer · Database &amp; System Development">
-  </picture>
+</div>
+
+## 🛰️ Sobre Mim
+
+Olá! Sou o **Gabriel**, desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**. Gosto de transformar ideias em sistemas funcionais, conectando lógica, dados e interfaces.
+
+Programo em **Java** para Android, crio aplicações **desktop e console em C#**, desenvolvo páginas com **HTML, CSS e JavaScript** e também me aventuro no **Arduino**, onde o código ganha vida fora da tela.
+
+<p align="center">✦ ───────── ✦ ───────── ✦</p>
+
+## 🚀 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,mysql,html,css,js,bootstrap,jquery,arduino&theme=dark&perline=5" alt="Java, C#, .NET, MySQL, HTML, CSS, JavaScript, Bootstrap, jQuery, Arduino"/>
+
+<p><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server"/></p>
+
+</div>
+
+## 🧰 Ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=androidstudio,visualstudio,vscode,github&theme=dark" alt="Android Studio, Visual Studio, VS Code, GitHub"/>
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench"/>
+  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE"/>
 </p>
 
-<img src="assets/system-decoration.svg" width="100%" alt="">
+</div>
 
-## `01 / ABOUT THE DEVELOPER`
+## 🌌 O que eu construo
 
-<img src="assets/droid-mascot.svg" width="120" align="right" alt="Droide mascote">
+<table width="100%">
+<tr>
+<td width="33%" align="center"><h3>🗄️ Back-end</h3>Java &amp; C#<br/><sub>Regras de negócio, desktop e console</sub></td>
+<td width="33%" align="center"><h3>💾 Database</h3>MySQL &amp; SQL Server<br/><sub>Modelagem e consultas</sub></td>
+<td width="33%" align="center"><h3>🖥️ Front-end</h3>HTML, CSS &amp; JS<br/><sub>Páginas com Bootstrap e jQuery</sub></td>
+</tr>
+</table>
 
-Hi, I’m **Gabriel Moura**, a developer in training who likes to understand how systems work and then build them. I have hands-on experience with **desktop, mobile, web and database** applications.
+## 🪐 Projetos
 
-My main interest is **back-end and databases**: the logic, rules and data that keep an application running. I also enjoy building interfaces and exploring different technologies.
+<!-- Cards de exemplo: troque nome, descrição e link pelos seus projetos reais -->
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>📱 App Android</h3>
+<p>Aplicativo de tarefas com cadastro e lembretes.</p>
+<p><code>Java</code> <code>Android Studio</code></p>
+<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🖥️ Sistema Desktop</h3>
+<p>Controle de estoque com cadastro e relatórios.</p>
+<p><code>C#</code> <code>SQL Server</code></p>
+<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌐 Site Responsivo</h3>
+<p>Página com formulário e layout adaptável.</p>
+<p><code>HTML</code> <code>CSS</code> <code>Bootstrap</code></p>
+<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 Estação Arduino</h3>
+<p>Leitura de sensores com alertas.</p>
+<p><code>Arduino</code> <code>C++</code></p>
+<p>💡 Ideia · <a href="https://github.com/SEU_USUARIO?tab=repositories">ver repositórios</a></p>
+</td>
+</tr>
+</table>
 
-Like a good astromech, I’m still collecting tools, fixing what breaks and learning with every mission.
+## 🎯 Objetivos Atuais
 
-<br clear="right">
+<div align="center">
+<img src="./assets/objetivos.svg" width="100%" alt="Terminal com meus objetivos: Back-end com Java e C#, bancos de dados e SQL, apps Android, Arduino e documentação"/>
+</div>
 
-<img src="assets/system-decoration.svg" width="100%" alt="">
+## 📊 My GitHub Stats ✦
 
-## `02 / TECHNOLOGY ARSENAL`
+<div align="center">
 
-### Back-end & application development
+<img width="54%" src="https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb&icon_color=7fd4ff" alt="Estatísticas do GitHub"/>
+<img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0a1128&title_color=e8c66a&text_color=cfe0fb" alt="Linguagens mais usadas"/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cs,js&amp;theme=dark" height="48" alt="Java, C#, JavaScript">
-</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=0a1128&ring=e8c66a&fire=e8c66a&currStreakLabel=7fd4ff&sideLabels=cfe0fb&currStreakNum=ffffff&sideNums=ffffff&dates=8fb4e3" alt="Sequência de contribuições"/>
 
-Android apps with Java in Android Studio, desktop and console apps with C# in Visual Studio, and JavaScript for web applications and interfaces.
+<img width="100%" src="https://github-activity-graph.luckylinux.dev/graph?username=SEU_USUARIO&bg_color=0a1128&color=cfe0fb&line=7fd4ff&point=e8c66a&area=true&hide_border=true" alt="Gráfico de atividade"/>
 
-### Front-end development
+</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery&amp;theme=dark" height="48" alt="HTML5, CSS3, JavaScript, Bootstrap, jQuery">
-</p>
+## 🏆 Troféus
 
-Web pages, interface structure, styling and responsive layouts, with frameworks and libraries.
+<div align="center">
+<img width="100%" src="https://github-trophies.vercel.app/?username=SEU_USUARIO&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8" alt="Troféus do GitHub"/>
+</div>
 
-### Database & data management
+## 🐍 Snake de Contribuições
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="48" alt="MySQL">
-  <img src="https://img.shields.io/badge/SQL-182746?style=for-the-badge" alt="SQL">
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-182746?style=for-the-badge" alt="Microsoft SQL Server">
-</p>
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake.svg" alt="Cobra percorrendo o gráfico de contribuições"/>
+</div>
 
-Creating and managing databases, writing SQL queries, organizing records and connecting applications to data.
+## 📡 Contato
 
-### Hardware & embedded systems
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" height="48" alt="Arduino">
-</p>
+<a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="https://instagram.com/SEU_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-Microcontroller programming, electronics and logic projects, software–hardware integration.
+<br/><br/>
 
-## What I can build
+<img src="./assets/footer.svg" width="100%" alt="Que seus commits sempre compilem. Obrigado pela visita!"/>
 
-<p align="center">
-  <img src="assets/module-backend.svg" width="410" alt="Back-end Systems: logic, business rules, validation, CRUD, desktop and console apps">
-  <img src="assets/module-database.svg" width="410" alt="Database Management: relational modeling, tables, SQL queries, MySQL and SQL Server">
-  <img src="assets/module-frontend.svg" width="410" alt="Front-end Interfaces: responsive pages with HTML, CSS, JavaScript, Bootstrap and jQuery">
-  <img src="assets/module-mobile.svg" width="410" alt="Mobile and Hardware: Android apps with Java, Arduino projects">
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `03 / DEVELOPMENT TOOLS`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,androidstudio,git,github&amp;theme=dark" height="48" alt="Visual Studio, VS Code, Android Studio, Git, GitHub">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-182746?style=for-the-badge&amp;logo=mysql&amp;logoColor=E8F1FA" alt="MySQL Workbench">
-  <img src="https://img.shields.io/badge/phpMyAdmin-182746?style=for-the-badge&amp;logo=phpmyadmin&amp;logoColor=E8F1FA" alt="phpMyAdmin">
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `04 / MISSION CONTROL`
-
-<!-- Troque NOME_DO_REPOSITORIO_1..3 pelos repositórios reais. Textos dos cards: tools/build_assets.py -->
-<p align="center">
-  <a href="https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO_1"><img src="assets/mission-desktop.svg" width="410" alt="Mission 01: Desktop Application (placeholder)"></a>
-  <a href="https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO_2"><img src="assets/mission-database.svg" width="410" alt="Mission 02: Database Management System (placeholder)"></a>
-  <a href="https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO_3"><img src="assets/mission-android.svg" width="410" alt="Mission 03: Android Application (placeholder)"></a>
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `05 / CURRENT MISSION`
-
-<p align="center">
-  <img src="assets/terminal.svg" width="540" alt="Terminal: main focus on back-end and database. Objectives: improve software architecture, develop more complete applications, deepen database knowledge, explore advanced back-end development, build integrated projects.">
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `06 / COMMAND CENTER ANALYTICS`
-
-<p align="center">
-  <img src="profile/stats.svg" width="420" alt="GitHub stats">
-  <img src="profile/top-langs.svg" width="420" alt="Linguagens mais usadas">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SEU_USUARIO&amp;background=101B32&amp;border=365A7D&amp;stroke=365A7D&amp;ring=82B6DF&amp;fire=E5BD73&amp;currStreakNum=E8F1FA&amp;sideNums=E8F1FA&amp;currStreakLabel=E5BD73&amp;sideLabels=82B6DF&amp;dates=9BAFC8" width="495" alt="Sequência atual, maior sequência e total de contribuições">
-</p>
-
-<p align="center">
-  <img src="profile/activity.svg" width="100%" alt="Gráfico de atividade dos últimos 31 dias">
-</p>
-
-<!-- Troféus: espelho comunitário. Se ficar fora do ar, apague este bloco ou use sua própria instância (ver GUIA.md). -->
-<p align="center">
-  <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=SEU_USUARIO&amp;theme=nord&amp;column=3&amp;margin-w=8&amp;margin-h=8&amp;no-frame=false" width="360" alt="Troféus do GitHub">
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `07 / CONTRIBUTION GALAXY`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg" width="100%" alt="Snake percorrendo o gráfico de contribuições">
-  </picture>
-</p>
-
-<img src="assets/system-decoration.svg" width="100%" alt="">
-
-## `08 / ESTABLISH CONNECTION`
-
-<p align="center">
-  <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-101B32?style=for-the-badge&amp;logo=github&amp;logoColor=E8F1FA" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-365A7D?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Email-82B6DF?style=for-the-badge" alt="Email"></a>
-</p>
-
-<p align="center">
-  <img src="assets/droid-footer.svg" width="600" alt="May the source be with you. Build, connect, create.">
-</p>
+</div>
