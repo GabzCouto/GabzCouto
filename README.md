@@ -12,7 +12,7 @@
 
 </div>
 
-## 🛰️ Sobre Mim
+##  Sobre Mim
 
 Olá! Sou o **Gabriel**, desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**. Gosto de transformar ideias em sistemas funcionais, conectando lógica, dados e interfaces.
 
