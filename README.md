@@ -101,12 +101,6 @@ Programo em **Java** para Android, crio aplicações **desktop e console em C#**
 
 </div>
 
-## 🏆 Troféus
-
-<div align="center">
-<img width="100%" src="https://github-trophies.vercel.app/?username=GabzCouto&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8" alt="Troféus do GitHub"/>
-</div>
-
 ## 📡 Contato
 
 <div align="center">
